@@ -26,19 +26,6 @@ https://api.github.com/users/{username}
 https://api.github.com/users/mojombo
 ```
 
-## GitHub Pages 部署
-
-1. 将 `index.html` 和 `README.md` 上传到 GitHub 仓库根目录。
-2. 进入仓库的 `Settings` -> `Pages`。
-3. `Source` 选择 `Deploy from a branch`。
-4. `Branch` 选择 `main`，目录选择 `/(root)`。
-5. 保存后等待 GitHub Pages 发布完成。
-
-发布后的访问地址通常是：
-
-```text
-https://你的GitHub用户名.github.io/仓库名/
-```
 
 ## 注意事项
 
